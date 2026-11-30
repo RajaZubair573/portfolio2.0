@@ -117,8 +117,8 @@ export const projects: Project[] = [
   {
     id: 37,
     name: "Zenora",
-    imagePath: "/projects/Zenora.png",
-    desc: "Zenora is a personal finance management app that brings money transfers, payment cards, balance tracking, rewards, and spending analytics together in one mobile experience.",
+    imagePath: "/projects/Zenora-Mockup.png",
+    desc: "Zenora is a personal finance management app that brings money transfers, payment cards, balance tracking, rewards, and spending analytics together in one mobile experience.nnn",
     link: "",
   },
   {
