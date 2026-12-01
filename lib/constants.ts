@@ -44,6 +44,13 @@ export const projects: Project[] = [
     link: "",
   },
   {
+    id: 39,
+    name: "Haven",
+    imagePath: "/projects/Haven-Mockup.png",
+    desc: "Haven is a modern personal finance app that helps users manage their money, track spending, monitor savings, and handle everyday banking activities in one seamless experience.",
+    link: "",
+  },
+  {
     id: 18,
     name: "CWESD",
     imagePath: "/projects/CWESD/CWESD - Mockup.png",
