@@ -51,6 +51,20 @@ export const projects: Project[] = [
     link: "",
   },
   {
+    id: 41,
+    name: "PakPower Dashboard",
+    imagePath: "/projects/PakPower/PakPower Dashboard in Warm Studio Light.png",
+    desc: "A centralized management dashboard that helps landlords and businesses monitor multiple meters, manage bulk top-ups, track consumption, and organize payments.",
+    link: "",
+  },
+  {
+    id: 40,
+    name: "PakPower Mobile App",
+    imagePath: "/projects/PakPower/Mobile Finance App Showcase.png",
+    desc: "A consumer-focused mobile application for purchasing electricity credit, managing meters, tracking consumption, and making digital payments.",
+    link: "",
+  },
+  {
     id: 18,
     name: "CWESD",
     imagePath: "/projects/CWESD/CWESD - Mockup.png",
@@ -90,6 +104,13 @@ export const projects: Project[] = [
     name: "Jibola x Fella Music",
     imagePath: "/projects/Jibola-Mockup.jpg",
     desc: "A unified music platform experience created by merging two distinct websites into one cohesive and engaging digital experience.",
+    link: "",
+  },
+  {
+    id: 42,
+    name: "PakPower Landing Page",
+    imagePath: "/projects/PakPower/PakPower Devices Studio Showcase.png",
+    desc: "A responsive website introducing PakPower's digital electricity services, highlighting its features, payment options, and smarter ways to manage electricity.",
     link: "",
   },
   {
