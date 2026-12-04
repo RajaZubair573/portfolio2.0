@@ -18,6 +18,35 @@ export interface CaseStudy {
 
 export const caseStudies: CaseStudy[] = [
   {
+    id: 10,
+    title: "PakPower — Electricity Top-up & Management Platform",
+    slug: "pakpower-electricity-platform",
+    overview:
+      "An unofficial product concept and design handoff for a connected electricity top-up and meter-management service across mobile, web dashboard, and responsive marketing website.",
+    challenge:
+      "Electricity top-ups and meter management can become fragmented, especially when people manage multiple properties or support family members remotely.",
+    solution:
+      "Designed a connected mobile app, web management dashboard, and responsive landing page in Figma, supported by a shared visual and component foundation for handoff.",
+    results: [
+      "Connected multi-platform product direction across three surfaces",
+      "Guided electricity top-up journey with clear status and receipt states",
+      "Mobile and web experiences for different management needs",
+      "Documented visual system and component handoff"
+    ],
+    gallery: [
+      "/projects/PakPower/PakPower Multi-Device Showcase.png",
+      "/projects/PakPower/Mobile Finance App Showcase.png",
+      "/projects/PakPower/PakPower Dashboard in Warm Studio Light.png",
+      "/projects/PakPower/PakPower Devices Studio Showcase.png"
+    ],
+    previews: {
+      desktop: "/projects/PakPower/PakPower Multi-Device Showcase.png",
+    },
+    tags: ["UI/UX Design", "Fintech / Utilities", "Mobile App", "Dashboard", "Web Design"],
+    link: "",
+    featured: true
+  },
+  {
     id: 1,
     title: "CyberRey — Cybersecurity Website Redesign",
     slug: "cyberrey-platform",
@@ -114,29 +143,6 @@ export const caseStudies: CaseStudy[] = [
 },
 
   {
-    id: 3,
-    title: "Axion Lighting E-Commerce",
-    slug: "axion-lighting-ecommerce",
-    overview: "Real client project: UI/UX design of Axion Lighting's e-commerce storefront, responsive mobile experience, and dashboard, developed by Synctom.",
-    challenge: "Create a premium online shopping experience and a dashboard for business operations, with one visual direction across storefront, mobile, and admin interfaces.",
-    solution: "Designed the visual system, storefront, mobile experience, and dashboard in Figma, retaining the client's original logo and presenting the direction directly to the client.",
-    results: [
-      "Created the brand palette, typography, and interface foundations around the client's retained logo",
-      "Designed the desktop storefront from product discovery through checkout",
-      "Designed the responsive mobile storefront and checkout screens",
-      "Designed the operational dashboard in the same visual language",
-      "Client reported that the live website helped bring in customers and inquiries beyond referrals"
-    ],
-    gallery: ["/projects/Axion/Axion-Mockup.png", "/projects/Axion/Axion_colorpalette.png", "/projects/Axion/Axion_typography.png", "/projects/Axion/Axion_Products_Pages.webp", "/projects/Axion/Axion_Projects_Pages.webp", "/projects/Axion/Axion_Blogs_Pages.webp", "/projects/Axion/Axion_AC_Pages.webp", "/projects/Axion/Axion_Order_Pages.webp", "/projects/Axion/Axion_Profile_Pages.webp", "/projects/Axion/Axion_Mobile_View.webp", "/projects/Axion/Axion_Dashboards.webp", "/projects/Axion/Axion-System-Board.png", "/projects/Axion/Axion Main Landing Page.png", "/projects/Axion/axion Mobile Landing Page.png"],
-    previews: {
-      desktop: "/projects/Axion/Axion-Mockup.png",
-    },
-    tags: ["UI/UX Design", "E-Commerce", "Visual System", "Dashboard Design"],
-    link: "https://www.figma.com/proto/9f0Zx8QtkreC2pR7xTk6ut/Axion-Landing-Pages?node-id=622-4523&p=f&viewport=261%2C279%2C0.02&t=wWShF8wyKCKlWKpL-1&scaling=scale-down-width&content-scaling=fixed&starting-point-node-id=622%3A4523&page-id=99%3A88",
-    featured: true,
-    liveUrl: "https://axionlights.com/"
-  },
-  {
     id: 7,
     title: "Light House E-commerce Website",
     slug: "light-house-ecommerce-website",
@@ -163,6 +169,29 @@ export const caseStudies: CaseStudy[] = [
     link: "https://www.figma.com/proto/xpokrtxgP4akM88XI3Rcej/Lighthouse-isb?node-id=187-2543&p=f&viewport=-403%2C50%2C0.06&t=9JasNXrElqMa9Kwu-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=187%3A2543&page-id=4%3A44",
     liveUrl: "https://www.lighthouseisb.com.pk/",
     featured: true
+  },
+  {
+    id: 3,
+    title: "Axion Lighting E-Commerce",
+    slug: "axion-lighting-ecommerce",
+    overview: "Real client project: UI/UX design of Axion Lighting's e-commerce storefront, responsive mobile experience, and dashboard, developed by Synctom.",
+    challenge: "Create a premium online shopping experience and a dashboard for business operations, with one visual direction across storefront, mobile, and admin interfaces.",
+    solution: "Designed the visual system, storefront, mobile experience, and dashboard in Figma, retaining the client's original logo and presenting the direction directly to the client.",
+    results: [
+      "Created the brand palette, typography, and interface foundations around the client's retained logo",
+      "Designed the desktop storefront from product discovery through checkout",
+      "Designed the responsive mobile storefront and checkout screens",
+      "Designed the operational dashboard in the same visual language",
+      "Client reported that the live website helped bring in customers and inquiries beyond referrals"
+    ],
+    gallery: ["/projects/Axion/Axion-Mockup.png", "/projects/Axion/Axion_colorpalette.png", "/projects/Axion/Axion_typography.png", "/projects/Axion/Axion_Products_Pages.webp", "/projects/Axion/Axion_Projects_Pages.webp", "/projects/Axion/Axion_Blogs_Pages.webp", "/projects/Axion/Axion_AC_Pages.webp", "/projects/Axion/Axion_Order_Pages.webp", "/projects/Axion/Axion_Profile_Pages.webp", "/projects/Axion/Axion_Mobile_View.webp", "/projects/Axion/Axion_Dashboards.webp", "/projects/Axion/Axion-System-Board.png", "/projects/Axion/Axion Main Landing Page.png", "/projects/Axion/axion Mobile Landing Page.png"],
+    previews: {
+      desktop: "/projects/Axion/Axion-Mockup.png",
+    },
+    tags: ["UI/UX Design", "E-Commerce", "Visual System", "Dashboard Design"],
+    link: "https://www.figma.com/proto/9f0Zx8QtkreC2pR7xTk6ut/Axion-Landing-Pages?node-id=622-4523&p=f&viewport=261%2C279%2C0.02&t=wWShF8wyKCKlWKpL-1&scaling=scale-down-width&content-scaling=fixed&starting-point-node-id=622%3A4523&page-id=99%3A88",
+    featured: true,
+    liveUrl: "https://axionlights.com/"
   },
   {
     id: 2,

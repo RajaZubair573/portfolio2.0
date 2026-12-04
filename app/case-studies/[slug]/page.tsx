@@ -19,6 +19,7 @@ import CallToAction from "@/components/call-to-action";
 import { CwesdCaseStudy } from "@/components/case-study/cwesd-case-study";
 import { LighthouseCaseStudy } from "@/components/case-study/lighthouse-case-study";
 import { MonivaCaseStudy } from "@/components/case-study/moniva-case-study";
+import { PakPowerCaseStudy } from "@/components/case-study/pakpower-case-study";
 import { PabloCaseStudy } from "@/components/case-study/pablo-case-study";
 import { PrimeRenovationsCaseStudy } from "@/components/case-study/prime-renovations-case-study";
 import { ReclaimCaseStudy } from "@/components/case-study/reclaim-case-study";
@@ -44,42 +45,49 @@ export async function generateMetadata({
   if (!caseStudy) return { title: "Case Study Not Found" };
 
   const detail = caseStudyDetails[caseStudy.slug];
+  const isPakPower = caseStudy.slug === "pakpower-electricity-platform";
   const isReclaim = caseStudy.slug === "reclaim-data-recovery-app";
   const isLightHouse = caseStudy.slug === "light-house-ecommerce-website";
   const isCwesd = caseStudy.slug === "cwesd-learning-platform";
   const isAxion = caseStudy.slug === "axion-lighting-ecommerce";
-  const pageTitle = isReclaim
-    ? "Reclaim — Data Recovery App Concept | Raja Zubair"
+  const pageTitle = isPakPower
+    ? "PakPower — Mobile App, Dashboard & Website UI/UX Design | Raja Zubair"
+    : isReclaim
+      ? "Reclaim — Data Recovery App Concept | Raja Zubair"
+      : isLightHouse
+        ? "Light House E-commerce Website | UI/UX Case Study — Raja Zubair"
+        : isCwesd
+          ? "CWESD Learning Platform | UI/UX Case Study — Raja Zubair"
+          : isAxion
+            ? "Axion Lighting E-commerce, Mobile & Dashboard Design | Raja Zubair"
+            : `${caseStudy.title} | Case Study`;
+  const description = isPakPower
+    ? "Explore PakPower, an unofficial multi-platform product concept featuring an electricity top-up mobile app, meter management dashboard, responsive website, and design-system handoff."
+    : isReclaim
+      ? "A mobile data recovery app concept designed to make scanning, previewing and restoring deleted files feel clear and reassuring."
+      : isLightHouse
+        ? "A client project by Raja Zubair: UI/UX design for a premium architectural lighting e-commerce website, designed in Figma and developed by Synctom using custom coding."
+        : isCwesd
+          ? "A real client project by Raja Zubair: UI/UX design for CWESD, a learning platform supporting women in technology through education, mentorship, and community."
+          : isAxion
+            ? "A real client project by Raja Zubair: UI/UX design of Axion Lighting's e-commerce storefront, responsive mobile experience, and dashboard, developed by Synctom."
+            : detail?.intro ?? caseStudy.overview;
+  const socialImage = isPakPower
+    ? "/projects/PakPower/PakPower Multi-Device Showcase.png"
     : isLightHouse
-      ? "Light House E-commerce Website | UI/UX Case Study — Raja Zubair"
+      ? "/projects/Lighthouse/Lighthouse-Mockup.png"
       : isCwesd
-        ? "CWESD Learning Platform | UI/UX Case Study — Raja Zubair"
+        ? "/projects/CWESD/CWESD - Mockup.png"
         : isAxion
-          ? "Axion Lighting E-commerce, Mobile & Dashboard Design | Raja Zubair"
-          : `${caseStudy.title} | Case Study`;
-  const description = isReclaim
-    ? "A mobile data recovery app concept designed to make scanning, previewing and restoring deleted files feel clear and reassuring."
-    : isLightHouse
-      ? "A client project by Raja Zubair: UI/UX design for a premium architectural lighting e-commerce website, designed in Figma and developed by Synctom using custom coding."
-      : isCwesd
-        ? "A real client project by Raja Zubair: UI/UX design for CWESD, a learning platform supporting women in technology through education, mentorship, and community."
-        : isAxion
-          ? "A real client project by Raja Zubair: UI/UX design of Axion Lighting's e-commerce storefront, responsive mobile experience, and dashboard, developed by Synctom."
-          : detail?.intro ?? caseStudy.overview;
-  const socialImage = isLightHouse
-    ? "/projects/Lighthouse/Lighthouse-Mockup.png"
-    : isCwesd
-      ? "/projects/CWESD/CWESD - Mockup.png"
-      : isAxion
-        ? "/projects/Axion/Axion-Mockup.png"
-        : caseStudy.previews.desktop;
+          ? "/projects/Axion/Axion-Mockup.png"
+          : caseStudy.previews.desktop;
 
   const metadata: Metadata = {
     title: pageTitle,
     description,
     openGraph: {
       title:
-        isReclaim || isLightHouse || isCwesd || isAxion
+        isPakPower || isReclaim || isLightHouse || isCwesd || isAxion
           ? pageTitle
           : caseStudy.title,
       description,
@@ -87,7 +95,7 @@ export async function generateMetadata({
     },
   };
 
-  if (isReclaim || isLightHouse || isCwesd || isAxion) {
+  if (isPakPower || isReclaim || isLightHouse || isCwesd || isAxion) {
     metadata.twitter = {
       card: "summary_large_image",
       title: pageTitle,
@@ -128,7 +136,17 @@ export default async function CaseStudyPage({
   let content;
   let standalone = false;
 
-  if (caseStudy.slug === "cyberrey-platform") {
+  if (caseStudy.slug === "pakpower-electricity-platform") {
+    content = (
+      <PakPowerCaseStudy
+        caseStudy={caseStudy}
+        index={index}
+        next={next}
+        previous={previous}
+      />
+    );
+    standalone = true;
+  } else if (caseStudy.slug === "cyberrey-platform") {
     content = (
       <CyberReyCaseStudy
         caseStudy={caseStudy}
